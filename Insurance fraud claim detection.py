@@ -14,7 +14,7 @@ from math import radians, sin, cos, sqrt, atan2 #Haversine distance formula
 # In[2]:
 
 
-df = pd.read_csv("C:\\Users\\ANKIT ANAND\\Downloads\\insurance_claims.csv")
+df = pd.read_csv("insurance_claims.csv")
 
 
 # In[3]:
